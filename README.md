@@ -497,7 +497,7 @@ Overall, NewsGenie serves as a learning project demonstrating how different AI t
 
 **Manasa Kasula**
 
-B.Tech – Computer Science and Engineering
+
 
 ---
 
@@ -509,5 +509,3 @@ B.Tech – Computer Science and Engineering
 - GNews API
 - Tavily Search API
 - Streamlit
-- Flask
-- Simplilearn learning program
