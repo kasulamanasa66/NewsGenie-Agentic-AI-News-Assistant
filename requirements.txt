@@ -1,0 +1,16 @@
+# NewsGenie-Agentic-AI-News-Assistant - Python dependencies
+# Tested versions from the NewsGenie-Agentic-AI-News-Assistant Colab environment are pinned where known.
+# Run in a compatible Python environment (Google Colab is the primary environment).
+
+google-genai>=2.12.1,<3
+google-auth==2.49.0
+langchain==1.5.2
+langgraph==1.2.24
+langchain-text-splitters
+chromadb==1.5.9
+tavily-python
+streamlit==1.68.0
+flask
+requests
+beautifulsoup4
+pydantic
